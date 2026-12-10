@@ -17,7 +17,7 @@ description: >
 
 ## 和已有 Skill 怎么分工
 
-完整调度见 [Skill 调度总图](https://github.com/suhao1314/ai-skill-index/blob/main/skill调度总图.md)（须等 ai-skill-index#1 合并后该文件才在 main 上）。谈创业时，值不值得做先调[想法验证](https://github.com/suhao1314/product-idea-validation)；对外怎么说调[文案撰写](https://github.com/suhao1314/chinese-copywriting)；发到哪调[账号运营](https://github.com/suhao1314/platform-account-operations)；课怎么教调[AI 教学](https://github.com/suhao1314/ai-teaching)。不要在本 Skill 里重写文案或剪辑规则。
+完整调度见 [Skill 调度总图](https://github.com/suhao1314/ai-skill-index/blob/main/skill调度总图.md)。谈创业时，值不值得做先调[想法验证](https://github.com/suhao1314/product-idea-validation)；对外怎么说调[文案撰写](https://github.com/suhao1314/chinese-copywriting)；发到哪调[账号运营](https://github.com/suhao1314/platform-account-operations)；课怎么教调[AI 教学](https://github.com/suhao1314/ai-teaching)。不要在本 Skill 里重写文案或剪辑规则。
 
 
 先打开 [ai-skill-index](https://github.com/suhao1314/ai-skill-index/blob/main/README.md) 对一下。无匹配不硬套，也不要在这里重复写别的 Skill 的流程。
